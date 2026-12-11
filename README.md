@@ -2,7 +2,8 @@
 
 Un script Bash léger qui affiche un aperçu des ressources d’un serveur Linux : utilisation CPU, mémoire, disque et processus les plus consommateurs.
 
-URL du projet : https://github.com/bidyhandrianarison/Server-Performance-Stats
+- Page du projet : https://roadmap.sh/projects/server-stats
+- Code source : https://github.com/bidyhandrianarison/Server-Performance-Stats
 
 ## Prérequis
 
